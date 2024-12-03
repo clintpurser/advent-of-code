@@ -38,7 +38,6 @@
 
 // Consider your entire calibration document. What is the sum of all of the calibration values?
 
-import 'dart:ffi';
 import 'dart:io';
 import 'dart:typed_data';
 
