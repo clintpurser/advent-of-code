@@ -97,6 +97,7 @@ int partTwo(String fileName) {
   return result;
 }
 
+// total brute force - not good
 bool isSafeWithProblemDampener(List<int> report) {
   if (isSafe(report)) return true;
 
