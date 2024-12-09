@@ -7,7 +7,6 @@ void main() async {
 
 int day8(String fileName) {
   final input = File(fileName).readAsLinesSync();
-  int result = 0;
 
   // get node positions
   Map<String, List<List<int>>> nodes = {};
