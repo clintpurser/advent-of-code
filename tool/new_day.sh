@@ -21,13 +21,17 @@ void main() {
   // print('RESULT Day $day part 2: \${part2('input.txt')}');
 }
 
+/// Reads a file that sits next to this script, wherever you run it from.
+List<String> readLines(String fileName) =>
+    File.fromUri(Platform.script.resolve(fileName)).readAsLinesSync();
+
 int part1(String fileName) {
-  final input = File(fileName).readAsLinesSync();
+  final input = readLines(fileName);
   return 0;
 }
 
 int part2(String fileName) {
-  final input = File(fileName).readAsLinesSync();
+  final input = readLines(fileName);
   return 0;
 }
 DART
