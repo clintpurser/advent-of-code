@@ -1,3 +1,7 @@
 # https://dart.dev/guides/libraries/private-files
 # Created by `dart pub`
 .dart_tool/
+
+# Puzzle inputs are personal and not meant to be shared
+lib/**/input.txt
+.aoc_session
