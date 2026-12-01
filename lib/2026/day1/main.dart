@@ -41,7 +41,7 @@ int part2(String fileName) {
       inventory[num] = (inventory[num] ?? 0) + 1;
    }
    
-   // Sort the inventory by value in descending order
+   // Sort the inventory by value in ascending order
    final sorted = inventory.entries.toList()..sort(((a, b) => a.value.compareTo(b.value)));
 
    // multiply top 3 together and return result
