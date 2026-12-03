@@ -13,3 +13,4 @@ dev_dependencies:
 dependencies:
   io: ^1.0.4
   dio: ^5.7.0
+  collection: ^1.19.1
